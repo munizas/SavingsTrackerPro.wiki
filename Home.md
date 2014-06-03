@@ -1,4 +1,4 @@
-# Welcome to the SavingsTrackerPro wiki!
+## Welcome to the SavingsTrackerPro wiki!
 
 SavingsTrackerPro is an application that helps you track your savings per month.  It does this by tracking your expenses during each month.  You can view your savings profile for any given date range.
 
